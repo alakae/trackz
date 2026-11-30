@@ -2,45 +2,45 @@
   "lockfile_version": "1",
   "packages": {
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-11-20T15:12:34Z",
-      "resolved": "github:NixOS/nixpkgs/9996594bd38077de6a018ec17453ba3d99182787?lastModified=1795187554&narHash=sha256-5q5%2FviwCcXSA4S2cSaKdjdYrHhk64qFbjLhCMlJnyeM%3D"
+      "last_modified": "2026-11-29T13:33:18Z",
+      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea?lastModified=1795959198&narHash=sha256-HunDlGCH5bjca3BHwRWYAEysLtHazGhqteeKXWH04Pk%3D"
     },
     "nodejs@latest": {
-      "last_modified": "2026-11-19T13:46:25Z",
+      "last_modified": "2026-11-28T20:25:06Z",
       "plugin_version": "0.0.6",
-      "resolved": "github:NixOS/nixpkgs/19cfded70b91ca0981373973c5b1efffdd4d6647#nodejs_27",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#nodejs_27",
       "source": "devbox-search",
-      "version": "27.0.0-alpha.0.1.1",
+      "version": "27.0.0-alpha.0.2.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/h7irf2yildwsh6fw24yba63hxylnbbpp-nodejs-27.0.0-alpha.0.1.1",
+              "path": "/nix/store/52cv4a9d0ycipn4z2as72xh3sv370fnj-nodejs-27.0.0-alpha.0.2.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/h7irf2yildwsh6fw24yba63hxylnbbpp-nodejs-27.0.0-alpha.0.1.1"
+          "store_path": "/nix/store/52cv4a9d0ycipn4z2as72xh3sv370fnj-nodejs-27.0.0-alpha.0.2.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/sl3y30jvyfga10njnb23vnr6qryvb5c7-nodejs-27.0.0-alpha.0.1.1",
+              "path": "/nix/store/k9mzvjs162sx0a3y0yric4ls4a16a6my-nodejs-27.0.0-alpha.0.2.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/sl3y30jvyfga10njnb23vnr6qryvb5c7-nodejs-27.0.0-alpha.0.1.1"
+          "store_path": "/nix/store/k9mzvjs162sx0a3y0yric4ls4a16a6my-nodejs-27.0.0-alpha.0.2.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/4zivv0s8lq9xl5jrbx2ka7ca50r7y0sy-nodejs-27.0.0-alpha.0.1.1",
+              "path": "/nix/store/2am33yf7qgskf7fqh79h05zyqzkq46g1-nodejs-27.0.0-alpha.0.2.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/4zivv0s8lq9xl5jrbx2ka7ca50r7y0sy-nodejs-27.0.0-alpha.0.1.1"
+          "store_path": "/nix/store/2am33yf7qgskf7fqh79h05zyqzkq46g1-nodejs-27.0.0-alpha.0.2.0"
         }
       }
     }
